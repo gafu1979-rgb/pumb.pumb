@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://gafu1979-rgb.github.io/pumb/sitemap.xml
